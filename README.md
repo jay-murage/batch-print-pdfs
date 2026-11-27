@@ -8,7 +8,7 @@ A PowerShell script to silently batch print all PDFs in a folder alphabetically 
 
 ## Setup
 ```powershell
-git clone https://github.com
+git clone https://github.com](https://github.com/jay-murage/batch-print-pdfs.git
 cd batch-print-pdfs
 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 ```
